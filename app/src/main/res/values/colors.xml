@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_bg">#FFFFFF</color>
+    <color name="brand_cream">#FFFEFA</color>
+    <color name="brand_yellow">#FBB710</color>
+    <color name="brand_yellow_light">#FFD75E</color>
+    <color name="brand_ink">#111111</color>
+    <color name="brand_muted">#595959</color>
+    <color name="brand_error">#B21414</color>
+    <color name="ic_launcher_background">#FBB710</color>
+</resources>
